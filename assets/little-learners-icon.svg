@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Little Learners">
-  <!-- Placeholder icon for Little Learners until the final app icon is ready -->
   <rect width="512" height="512" rx="112" fill="#FDF1E3"/>
   <circle cx="400" cy="112" r="44" fill="#F2A33A"/>
   <g font-family="Bricolage Grotesque, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="104" text-anchor="middle">
