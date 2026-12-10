@@ -124,7 +124,7 @@ html[lang="ar"] .learn-card .tag { font-family: var(--font-ar); letter-spacing: 
 .gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 230px); gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 22px; scrollbar-width: thin; }
 .shot { scroll-snap-align: start; display: grid; gap: 12px; margin: 0; }
 .shot .frame {
-  aspect-ratio: 9 / 19.5; border-radius: 30px; padding: 9px; background: #0A1622;
+  aspect-ratio: 9 / 16; border-radius: 28px; padding: 9px; background: #0A1622;
   box-shadow: 0 24px 40px -24px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.06);
 }
 .shot .screen {
