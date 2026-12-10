@@ -70,29 +70,35 @@
         <h2>Create a Room, add expenses, settle up</h2>
         <p>Invite members with a code and add every expense: who paid, how much and who shares it. Mess Manager works out who owes whom and suggests the fewest payments to settle.</p>
       </div>
-      <div class="grid">
-        <div class="card feature">
-          <h3><span class="check" aria-hidden="true">✓</span>Every change is recorded</h3>
+      <div class="tiles">
+        <div class="tile">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg></span>
+          <h3>Every change is recorded</h3>
           <p>Edits and deletions stay visible in the history, so nothing disappears.</p>
         </div>
-        <div class="card feature">
-          <h3><span class="check" aria-hidden="true">✓</span>Payments need proof</h3>
+        <div class="tile">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>
+          <h3>Payments need proof</h3>
           <p>Upload a receipt and the Room Admin confirms it, so "I already paid" is easy to check.</p>
         </div>
-        <div class="card feature">
-          <h3><span class="check" aria-hidden="true">✓</span>Months lock after settlement</h3>
+        <div class="tile">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+          <h3>Months lock after settlement</h3>
           <p>Once a month is settled, its records cannot be quietly changed.</p>
         </div>
-        <div class="card feature">
-          <h3><span class="check" aria-hidden="true">✓</span>Raise a flag</h3>
+        <div class="tile">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg></span>
+          <h3>Raise a flag</h3>
           <p>If something looks wrong, flag it. The Admin reviews it in the open.</p>
         </div>
-        <div class="card feature">
-          <h3><span class="check" aria-hidden="true">✓</span>Need Requests</h3>
+        <div class="tile">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span>
+          <h3>Need Requests</h3>
           <p>Tell the Room what is needed, like gas, rice or cleaning, and see who takes it.</p>
         </div>
-        <div class="card feature">
-          <h3><span class="check" aria-hidden="true">✓</span>Reports you can verify</h3>
+        <div class="tile">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 15l2 2 4-4"/></svg></span>
+          <h3>Reports you can verify</h3>
           <p>PDF and CSV reports carry a reference number anyone can check.</p>
         </div>
       </div>
@@ -106,23 +112,28 @@
         <h2>Free for every Room. Ad-free if you like.</h2>
         <p>Every feature is in the free app. The subscription only removes the ads.</p>
       </div>
-      <div class="grid grid-2">
-        <div class="card">
+      <div class="plans">
+        <div class="plan">
           <span class="pill">Free</span>
+          <div class="plan-name">Free<small>Every feature included</small></div>
           <h3>Mess Manager Free</h3>
           <p>All features: Rooms, expenses, settlements, payment proof, reports, four languages and offline use. Small banner ads keep it free. Ads never show on payment, settlement, dispute, sign-in or account deletion screens.</p>
         </div>
-        <div class="card">
+        <div class="plan plan-dark">
           <span class="pill">Ad-free</span>
+          <div class="plan-name">Ad-free<small>Monthly or Yearly</small></div>
           <h3>Ad-free subscription</h3>
           <p>The same app with no ads, as a Monthly or Yearly plan. Google Play shows the price in your currency before you pay and handles the payment. We never see your card or bank details.</p>
         </div>
       </div>
-      <div class="stack" style="margin-top:24px">
+      <div class="callout">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span>
+        <div class="stack">
         <h3>Manage or cancel your subscription</h3>
         <p>Open Google Play, tap your profile, then <b>Payments &amp; subscriptions → Subscriptions</b>, choose Mess Manager and tap Cancel. You keep ad-free until the end of the period you paid for. Deleting the app or your account does not cancel a subscription by itself.</p>
         <div class="hero-actions">
           <a class="btn btn-navy" href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">Open Google Play subscriptions</a>
+        </div>
         </div>
       </div>
     </div>
@@ -133,17 +144,18 @@
       <div class="stack">
         <span class="eyebrow">Made for every Room</span>
         <h2>Any currency, four languages, works offline</h2>
+        <div class="chips"><span class="chip">English</span><span class="chip" lang="ar">العربية</span><span class="chip" lang="ur">اردو</span><span class="chip" lang="hi">हिन्दी</span><span class="chip">Any currency</span><span class="chip">Offline</span></div>
         <p>English, العربية, اردو and हिन्दी with full right-to-left support. Entries made offline sync when you are back online. Phone notifications tell you about payments, settlements and Need Requests.</p>
         <p>Mess Manager does not hold or move money. It is a shared notebook. Small banner ads keep it free, and an optional subscription removes them.</p>
       </div>
       <div class="stack">
         <span class="eyebrow">Your data, your choice</span>
-        <ul class="links-list">
-          <li><a href="privacy/index.html">Privacy Policy <span>What we collect and why</span></a></li>
-          <li><a href="terms/index.html">Terms of Use <span>Rules for using the app</span></a></li>
-          <li><a href="delete-account/index.html">Delete your account <span>Without the app</span></a></li>
-          <li><a href="../support/index.html">Support and FAQ <span>Get help</span></a></li>
-          <li><a href="../support/index.html#grievance">Grievance Officer <span>Complaints and data requests</span></a></li>
+        <ul class="link-tiles">
+          <li><a href="privacy/index.html"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg></span><span><b>Privacy Policy</b><small>What we collect and why</small></span><span class="go" aria-hidden="true">→</span></a></li>
+          <li><a href="terms/index.html"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span><b>Terms of Use</b><small>Rules for using the app</small></span><span class="go" aria-hidden="true">→</span></a></li>
+          <li><a href="delete-account/index.html"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></span><span><b>Delete your account</b><small>Without the app</small></span><span class="go" aria-hidden="true">→</span></a></li>
+          <li><a href="../support/index.html"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7v.5"/><path d="M12 17h.01"/></svg></span><span><b>Support and FAQ</b><small>Get help</small></span><span class="go" aria-hidden="true">→</span></a></li>
+          <li><a href="../support/index.html#grievance"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><span><b>Grievance Officer</b><small>Complaints and data requests</small></span><span class="go" aria-hidden="true">→</span></a></li>
         </ul>
       </div>
     </div>
