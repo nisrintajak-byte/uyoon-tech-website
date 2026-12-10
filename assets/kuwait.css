@@ -96,9 +96,29 @@ html[lang="ar"] .mini-label { font-family: var(--font-ar); letter-spacing: 0; fo
 }
 
 /* Why us */
-.kw .card { border-radius: 16px; }
-.kw .card h3 { display: flex; align-items: center; gap: 10px; }
-.kw .card h3::before { content: ""; width: 9px; height: 9px; background: var(--gold); transform: rotate(45deg); flex: none; }
+.kw #why .grid { counter-reset: why; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.kw .card { border-radius: 18px; }
+.kw #why .card {
+  position: relative; overflow: hidden; counter-increment: why; padding: 28px 26px 52px;
+  background: radial-gradient(90% 70% at 100% 0%, color-mix(in srgb, var(--gold) 14%, transparent), transparent 70%), var(--card);
+  box-shadow: 0 10px 26px -18px rgba(11,37,64,0.3);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.kw #why .card::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--gold), #F1DDA8);
+  transform: scaleX(0.2); transform-origin: left; transition: transform .45s ease;
+}
+html[dir="rtl"] .kw #why .card::before { transform-origin: right; }
+.kw #why .card::after {
+  content: counter(why, decimal-leading-zero); position: absolute; inset-inline-end: 6px; bottom: -18px; pointer-events: none;
+  font: 800 5rem/1 var(--font-display); color: transparent; -webkit-text-stroke: 1.5px color-mix(in srgb, var(--gold) 40%, transparent);
+}
+.kw #why .card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--gold) 55%, var(--line)); box-shadow: 0 24px 44px -24px color-mix(in srgb, var(--gold) 80%, transparent); }
+.kw #why .card:hover::before { transform: scaleX(1); }
+.kw #why .card p { position: relative; }
+@media (prefers-reduced-motion: reduce) { .kw #why .card, .kw #why .card::before { transition: none; } .kw #why .card:hover { transform: none; } }
+.kw .card h3 { display: flex; align-items: center; gap: 12px; }
+.kw .card h3::before { content: ""; width: 12px; height: 12px; background: var(--gold); transform: rotate(45deg); flex: none; box-shadow: 0 0 0 5px var(--gold-soft); }
 
 /* Contact */
 .contact-box { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; display: grid; gap: 16px; border-top: 3px solid var(--gold); }

@@ -57,30 +57,34 @@
         <h2>Help for each of our products</h2>
         <p>Every product has its own questions, privacy policy and terms. Questions about your account and data for all products are at the end.</p>
       </div>
-      <div class="grid grid-2">
-        <a class="card product-pick" href="#mess-manager">
-          <img src="../assets/mess-manager-icon.png" alt="" width="48" height="48" style="border-radius:12px">
+      <div class="picks">
+        <a class="pick" href="#mess-manager" style="--accent:#184670">
+          <img src="../assets/mess-manager-icon.png" alt="" width="60" height="60">
           <span><h3>Mess Manager</h3><p>Shared expenses for Rooms, flats and messes.</p></span>
+          <span class="go" aria-hidden="true">↓</span>
         </a>
-        <a class="card product-pick" href="#uyoon-al-wasel">
-          <img src="../assets/uyoon-al-wasel-icon.png" alt="" width="48" height="48" style="border-radius:12px">
+        <a class="pick" href="#uyoon-al-wasel" style="--accent:#0D7C73">
+          <img src="../assets/uyoon-al-wasel-icon.png" alt="" width="60" height="60">
           <span><h3>Uyoon Al Wasel</h3><p>A QR and NFC car sticker to reach a vehicle owner privately.</p></span>
+          <span class="go" aria-hidden="true">↓</span>
         </a>
-        <a class="card product-pick" href="#salon-booking">
-          <img src="../assets/salon-booking-icon.svg" alt="" width="48" height="48" style="border-radius:12px">
+        <a class="pick" href="#salon-booking" style="--accent:#8C6519">
+          <img src="../assets/salon-booking-icon.svg" alt="" width="60" height="60">
           <span><h3>Salon Booking Platform</h3><p>Online appointments for salons, nail studios, cosmetics shops and cafes.</p></span>
+          <span class="go" aria-hidden="true">↓</span>
         </a>
       </div>
     </div>
   </section>
 
   <section class="section" id="mess-manager">
-    <div class="wrap">
+    <div class="wrap faq">
       <div class="section-head">
-        <span class="eyebrow">Mess Manager</span>
+        <div class="faq-id"><img src="../assets/mess-manager-icon.png" alt="" width="52" height="52"><span class="eyebrow">Mess Manager</span></div>
         <h2>Mess Manager questions</h2>
-        <p><a href="../mess-manager/index.html">About the app</a> · <a href="../mess-manager/privacy/index.html">Privacy Policy</a> · <a href="../mess-manager/terms/index.html">Terms of Use</a></p>
+        <p class="faq-links"><a href="../mess-manager/index.html">About the app</a><a href="../mess-manager/privacy/index.html">Privacy Policy</a><a href="../mess-manager/terms/index.html">Terms of Use</a></p>
       </div>
+      <div class="faq-list">
       <details>
         <summary>How do I join my Room?</summary>
         <p>Ask your Room Admin for the Room code. In the app, tap "Join with a code" and enter it. The Admin approves your request, and you get a notification when you are in.</p>
@@ -109,16 +113,18 @@
         <summary>How do I delete my account?</summary>
         <p>Use Settings in the app, or the <a href="../mess-manager/delete-account/index.html">delete account page</a> if you no longer have the app. Your sign-in stops immediately. Records stay read-only for two months for your former Rooms' accounts, then everything linked to you is deleted.</p>
       </details>
+      </div>
     </div>
   </section>
 
   <section class="section" id="uyoon-al-wasel">
-    <div class="wrap">
+    <div class="wrap faq">
       <div class="section-head">
-        <span class="eyebrow">Uyoon Al Wasel</span>
+        <div class="faq-id"><img src="../assets/uyoon-al-wasel-icon.png" alt="" width="52" height="52"><span class="eyebrow">Uyoon Al Wasel</span></div>
         <h2>Uyoon Al Wasel questions</h2>
-        <p><a href="https://wasel.utplgroup.com">Visit the site</a> · <a href="https://wasel.utplgroup.com/privacy">Privacy Policy</a> · <a href="https://wasel.utplgroup.com/terms">Terms of Service</a></p>
+        <p class="faq-links"><a href="https://wasel.utplgroup.com">Visit the site</a><a href="https://wasel.utplgroup.com/privacy">Privacy Policy</a><a href="https://wasel.utplgroup.com/terms">Terms of Service</a></p>
       </div>
+      <div class="faq-list">
       <details>
         <summary>How does someone reach me without seeing my number?</summary>
         <p>They scan the sticker on your car with their phone camera, or tap it with NFC, pick a reason such as "Lights are on" and send. You get the alert by SMS, WhatsApp or notification, in your own language. Neither side sees the other's phone number.</p>
@@ -139,16 +145,18 @@
         <summary>Can I pause alerts or stop someone who misuses my sticker?</summary>
         <p>Yes. In your dashboard you can pause alerts for a few hours, set daily quiet hours, and block a person who keeps sending unwanted alerts.</p>
       </details>
+      </div>
     </div>
   </section>
 
   <section class="section" id="salon-booking">
-    <div class="wrap">
+    <div class="wrap faq">
       <div class="section-head">
-        <span class="eyebrow">Salon Booking Platform</span>
+        <div class="faq-id"><img src="../assets/salon-booking-icon.svg" alt="" width="52" height="52"><span class="eyebrow">Salon Booking Platform</span></div>
         <h2>Salon Booking Platform questions</h2>
-        <p><a href="https://salon.utplgroup.com/">Visit the site</a></p>
+        <p class="faq-links"><a href="https://salon.utplgroup.com/">Visit the site</a></p>
       </div>
+      <div class="faq-list">
       <details>
         <summary>How do I book an appointment?</summary>
         <p>Open the booking link your salon shared with you, choose a service, a staff member and a free time, then enter your name and mobile number. No app or account is needed, and you get a Booking ID on screen.</p>
@@ -165,15 +173,17 @@
         <summary>Can other salons see my customers or bookings?</summary>
         <p>No. Every salon's data is kept fully separate. Only you and your staff see your bookings.</p>
       </details>
+      </div>
     </div>
   </section>
 
   <section class="section" id="general">
-    <div class="wrap">
+    <div class="wrap faq">
       <div class="section-head">
-        <span class="eyebrow">All products</span>
+        <div class="faq-id"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg></span><span class="eyebrow">All products</span></div>
         <h2>Account, data and privacy</h2>
       </div>
+      <div class="faq-list">
       <details>
         <summary>I'm not sure which product my question is about.</summary>
         <p>Just email support@utplgroup.com and describe what you see. We will pass it to the right team.</p>
@@ -186,6 +196,7 @@
         <summary>How do I get a copy of my data, or delete it?</summary>
         <p>Use the options inside the product, or write to the Grievance Officer below. We answer every data request within 30 days.</p>
       </details>
+      </div>
     </div>
   </section>
 
@@ -196,7 +207,7 @@
         <h2>Complaints and data requests</h2>
         <p>For a complaint about any of our products, a privacy concern, or a request about your personal data, write to our Grievance Officer. Please say which product it is about. We acknowledge your message and give a full answer within 30 days.</p>
       </div>
-      <div class="register" aria-label="Grievance Officer details">
+      <div class="register register-amber" aria-label="Grievance Officer details">
         <dl>
           <dt>Name</dt><dd>Khizar Yar Khan</dd>
           <dt>Email</dt><dd>support@utplgroup.com</dd>
