@@ -17,3 +17,11 @@ html[lang="ar"] .eyebrow, html[lang="ar"] .pill, html[lang="ar"] .register dt { 
 .switch a[lang="ar"] { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; font-size: 0.9rem; }
 .ltr { direction: ltr; unicode-bidi: isolate; }
 .head-tools { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+/* Tables (e.g. what is stored on the device) */
+.table-wrap { overflow-x: auto; margin: 10px 0 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+.policy table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 560px; }
+.policy th, .policy td { text-align: start; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.policy th { font: 600 0.75rem/1.4 var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); background: var(--paper); }
+html[lang="ar"] .policy th { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; text-transform: none; letter-spacing: 0; font-size: 0.85rem; }
+.policy tbody tr:last-child td { border-bottom: 0; }
