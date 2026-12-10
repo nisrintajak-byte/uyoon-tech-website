@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Little Learners">
+  <rect width="512" height="512" rx="112" fill="#FDF1E3"/>
+  <circle cx="400" cy="112" r="44" fill="#F2A33A"/>
+  <g font-family="Bricolage Grotesque, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="104" text-anchor="middle">
+    <rect x="76" y="300" width="132" height="132" rx="22" fill="#184670"/>
+    <text x="142" y="402" fill="#FFFFFF">A</text>
+    <rect x="232" y="300" width="132" height="132" rx="22" fill="#F2A33A" transform="rotate(-6 298 366)"/>
+    <text x="298" y="402" fill="#14202B" transform="rotate(-6 298 366)">B</text>
+    <rect x="154" y="150" width="132" height="132" rx="22" fill="#2E9E7A" transform="rotate(5 220 216)"/>
+    <text x="220" y="252" fill="#FFFFFF" transform="rotate(5 220 216)">C</text>
+  </g>
+</svg>
