@@ -17,8 +17,9 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@300;400;500;600&family=JetBrains+Mono:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/scanner.css">
 </head>
 <body>
 <!--page-start-->
@@ -39,16 +40,77 @@
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Uyoon Tech Solutions</span>
-    <h1>Software for <em>everyday life.</em></h1>
-    <p class="lead">We build simple, trustworthy apps for people in India and the GCC: from sharing household expenses to reaching a vehicle owner without sharing a phone number, or booking a salon appointment. Every product works in English, Arabic, Urdu and Hindi, and keeps your data private.</p>
-    <div class="hero-actions">
-      <a class="btn btn-amber" href="#apps">See our products</a>
-      <a class="btn btn-ghost" href="support/index.html">Get support</a>
+<section class="sh" aria-labelledby="sh-title">
+  <div class="wrap sh-copy">
+    <div>
+      <span class="eyebrow">Uyoon Tech Solutions</span>
+      <h1 id="sh-title">Software for everyday life. <em>Explained in plain words.</em></h1>
+    </div>
+    <div>
+      <p class="lead">We build simple, trustworthy apps for people in India and the GCC. Every product works in English, Arabic, Urdu and Hindi and keeps your data private. Watch each screen turn into the plain facts behind it.</p>
+      <div class="hero-actions">
+        <a class="btn btn-amber" href="#apps">See our products</a>
+        <a class="btn btn-ghost" href="support/index.html">Get support</a>
+      </div>
     </div>
   </div>
+  <div class="sh-zone" aria-hidden="true">
+    <div class="sh-badge"><span>Now reading</span><div><span class="n">Uyoon Tech</span><span class="l">About us</span></div></div>
+    <div class="sh-line"><b></b><i></i></div>
+    <div class="sh-belt">
+      <div class="sh-reads"></div>
+      <div class="sh-cards">
+        <div class="sh-card c-home">
+          <div class="k-nav"><div class="k-logo"><img src="assets/uyoon-tech-mark.svg" alt="">Uyoon Tech</div><div class="k-menu"><span>Apps</span><span>Services</span><span>Support</span></div></div>
+          <img class="abs h-mark" width="420" height="428" src="assets/uyoon-tech-mark.svg" alt="">
+          <h3 class="abs">Software for <em>everyday life.</em></h3>
+          <div class="abs apps"><div><img src="assets/mess-manager-icon.png" alt="">Mess Manager</div><div><img src="assets/uyoon-al-wasel-icon.png" alt="">Al Wasel</div><div><img src="assets/salon-booking-icon.svg" alt="">Salon</div><div><img src="assets/little-learners-icon.svg" alt="">Little Learners</div></div>
+          <div class="abs stat"><div><strong>4</strong>apps</div><div><strong>4</strong>languages</div></div>
+        </div>
+        <div class="sh-card c-mm">
+          <div class="k-nav"><div class="k-logo"><img src="assets/mess-manager-icon.png" alt="">Mess Manager</div><div class="k-menu"><span>Expenses</span><span class="on">Balances</span><span>Room</span></div></div>
+          <div class="abs owed">Room 14 · you are owed</div>
+          <div class="abs amt"><sup>KWD</sup>18.750</div>
+          <div class="abs rows">
+            <div><span>Groceries<small>Faisal paid · 5 share</small></span><b>12.500</b></div>
+            <div><span>Internet<small>You paid · 5 share</small></span><b>15.000</b></div>
+            <div><span>Gas cylinder<small>Arif paid · 4 share</small></span><b>4.000</b></div>
+          </div>
+          <div class="abs dark-pill">Settle up</div>
+          <div class="abs lang">EN · AR · UR · HI</div>
+        </div>
+        <div class="sh-card c-wa">
+          <div class="k-nav"><div class="k-logo"><img src="assets/uyoon-al-wasel-icon.png" alt="">Uyoon Al Wasel</div><div class="k-menu"><span class="on">Scan</span><span>My stickers</span><span>Family</span></div></div>
+          <div class="abs qr"></div>
+          <div class="abs wa-t"><h3>Reach the owner. Not their number.</h3><p>Scan the sticker on this car to send an alert. The owner's phone number stays private, and in an emergency their family gets your location.</p></div>
+          <div class="abs wa-b"><span>Notify owner</span><span>Emergency</span></div>
+          <div class="abs wa-f">QR + NFC sticker</div>
+        </div>
+        <div class="sh-card c-sa">
+          <div class="k-nav"><div class="k-logo"><img src="assets/salon-booking-icon.svg" alt="">Your Salon</div><div class="k-menu"><span>Services</span><span class="on">Book</span><span>Contact</span></div></div>
+          <div class="abs steps"><span>1 · Service</span><span>2 · Staff</span><span class="on">3 · Time</span></div>
+          <h3 class="abs sa-h">Pick a free slot<small>Haircut and beard · with Sameer · Thursday</small></h3>
+          <div class="abs slots"><span class="x">10:00</span><span>10:30</span><span>11:00</span><span class="on">11:30</span><span class="x">12:00</span><span>12:30</span><span>16:00</span><span>16:30</span><span class="x">17:00</span><span>17:30</span><span>18:00</span><span>18:30</span></div>
+          <div class="abs sa-f"><span>salon.utplgroup.com/your-salon</span><b>Confirm booking</b></div>
+        </div>
+        <div class="sh-card c-ll">
+          <div class="k-nav"><div class="k-logo"><img src="assets/little-learners-icon.svg" alt="">Little Learners</div><div class="k-menu"><span class="on">Words</span><span>Numbers</span><span>Facts</span></div></div>
+          <div class="abs tiles"><span>A</span><span>أ</span><span>अ</span></div>
+          <div class="abs ll-w">Apple · تفاحة · सेब<small>Tap a letter to hear it</small></div>
+          <div class="abs ll-p"><div><span>Words</span><b>12 / 26</b></div><div><span>Numbers</span><b>1 to 20</b></div><div><span>Stars today</span><b>7</b></div></div>
+          <div class="abs ll-f"><span>Ages 4 to 8</span><span>No ads</span><span>No sign-up</span></div>
+        </div>
+        <div class="sh-card c-ar" dir="rtl">
+          <div class="k-nav"><div class="k-logo"><img src="assets/uyoon-tech-mark.svg" alt="">عيون تك</div><div class="k-menu"><span>الدعم</span><span>الخدمات</span><span class="on">التطبيقات</span></div></div>
+          <h3 class="abs ar-h">برمجيات للحياة اليومية<small>تطبيقات بسيطة وموثوقة للهند ودول الخليج</small></h3>
+          <div class="abs ar-l"><div><span>مدير السكن</span><b>Android</b></div><div><span>عيون الوصل</span><b>Web</b></div><div><span>حجوزات الصالون</span><b>Web</b></div><div><span>المتعلمون الصغار</span><b>Android</b></div></div>
+          <div class="abs ar-langs"><span class="on">العربية</span><span>English</span><span>اردو</span><span>हिन्दी</span></div>
+        </div>
+      </div>
+      <canvas class="sh-fx"></canvas>
+    </div>
+  </div>
+  <p class="sh-hint">Hover to slow the belt, or drag it to look behind any screen. Screen contents are examples.</p>
 </section>
 
 <main>
@@ -209,6 +271,7 @@
   </div>
 </footer>
 <script src="assets/site.js"></script>
+<script src="assets/scanner.js"></script>
 <!--page-end-->
 </body>
 </html>
