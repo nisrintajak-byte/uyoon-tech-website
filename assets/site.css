@@ -208,3 +208,64 @@ details p { color: var(--muted); padding-bottom: 16px; }
 .switch a { color: var(--on-navy-muted); text-decoration: none; font: 600 0.85rem/1 var(--font-body); padding: 7px 12px; border-radius: 999px; }
 .switch a:hover { color: var(--on-navy); }
 .switch a[aria-current] { background: var(--amber); color: #14202B; }
+
+/* Home: "Apps we have built" product cards. Each card takes its accent from the app's own icon (--accent). */
+.apps { display: grid; gap: 24px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) { .apps { grid-template-columns: 1fr; gap: 20px; } }
+.app-card {
+  --accent: var(--navy);
+  position: relative; display: flex; flex-direction: column; min-width: 0;
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+  box-shadow: 0 1px 2px rgba(20,32,43,0.04), 0 8px 24px -16px rgba(20,32,43,0.18);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.app-card:hover, .app-card:focus-within {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  box-shadow: 0 2px 4px rgba(20,32,43,0.05), 0 24px 44px -22px color-mix(in srgb, var(--accent) 70%, transparent);
+}
+@media (prefers-reduced-motion: reduce) { .app-card { transition: none; } .app-card:hover, .app-card:focus-within { transform: none; } }
+.app-card-cover {
+  position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap-reverse;
+  padding: 26px 26px 0; min-height: 132px;
+  background:
+    radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--accent) 26%, transparent) 0%, transparent 60%),
+    linear-gradient(135deg, color-mix(in srgb, var(--accent) 14%, var(--card)), color-mix(in srgb, var(--accent) 4%, var(--card)));
+}
+.app-card-cover::before {
+  /* the site's ledger rules, faint, in the app's colour */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 23px, color-mix(in srgb, var(--accent) 12%, transparent) 23px 24px);
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent 90%); mask-image: linear-gradient(to bottom, #000, transparent 90%);
+}
+.app-card-icon {
+  position: relative; width: 84px; height: 84px; border-radius: 20px; margin-bottom: -30px;
+  background: var(--card); box-shadow: 0 0 0 4px var(--card), 0 14px 26px -10px color-mix(in srgb, var(--accent) 60%, rgba(0,0,0,0.5));
+}
+.app-card-cover .pill { position: relative; align-self: flex-start; background: var(--card); color: color-mix(in srgb, var(--accent) 80%, var(--ink)); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); line-height: 1.3; }
+.app-card-body { display: grid; gap: 6px; align-content: start; padding: 46px 26px 6px; flex: 1; }
+.app-card-body h3 { font-size: 1.45rem; font-weight: 700; }
+.app-card-ar { font-size: 1rem; color: color-mix(in srgb, var(--accent) 75%, var(--ink)); font-weight: 600; justify-self: start; }
+.app-card-body p { color: var(--muted); margin-top: 6px; font-size: 0.98rem; }
+.app-card-cta {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin: 18px 26px 26px; padding: 13px 18px; border-radius: 12px;
+  background: var(--accent); color: #fff; font: 600 0.98rem/1.3 var(--font-body); text-decoration: none;
+  transition: filter .2s ease;
+}
+.app-card-cta:hover { filter: brightness(1.1); }
+.app-card-cta .arrow { font-size: 1.15rem; transition: transform .2s ease; }
+.app-card:hover .app-card-cta .arrow { transform: translateX(4px); }
+[dir="rtl"] .app-card-cta .arrow { transform: scaleX(-1); }
+[dir="rtl"] .app-card:hover .app-card-cta .arrow { transform: scaleX(-1) translateX(4px); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .app-card-ar, :root:not([data-theme="light"]) .app-card-cover .pill { color: color-mix(in srgb, var(--accent) 45%, var(--ink)); }
+}
+:root[data-theme="dark"] .app-card-ar, :root[data-theme="dark"] .app-card-cover .pill { color: color-mix(in srgb, var(--accent) 45%, var(--ink)); }
+@media (max-width: 480px) {
+  .app-card-cover { padding: 20px 20px 0; min-height: 116px; }
+  .app-card-icon { width: 72px; height: 72px; border-radius: 18px; }
+  .app-card-body { padding: 40px 20px 4px; }
+  .app-card-cta { margin: 16px 20px 20px; }
+}
+@media (max-width: 480px) { .app-card-cover .pill { border-radius: 10px; letter-spacing: 0.04em; } }
