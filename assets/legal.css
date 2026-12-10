@@ -1,0 +1,19 @@
+/* Policy pages (e.g. /little-learners/privacy): a readable column on top of site.css. */
+.policy-hero { padding-block: 44px 52px; }
+.policy { max-width: 760px; }
+.policy h2 { font-size: 1.35rem; margin: 36px 0 10px; }
+.policy p, .policy li { color: var(--ink); max-width: none; }
+.policy p + p { margin-top: 10px; }
+.policy ul { margin: 8px 0 0; padding-inline-start: 22px; display: grid; gap: 6px; }
+.policy .summary { background: var(--amber-soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+.policy .summary h2 { margin-top: 0; }
+.policy .register { margin-top: 12px; }
+.policy-meta { color: var(--on-navy-muted); font-size: 0.95rem; }
+
+/* Arabic pages */
+html[lang="ar"] body { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; line-height: 1.85; }
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { font-family: "Noto Kufi Arabic", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; letter-spacing: 0; line-height: 1.45; }
+html[lang="ar"] .eyebrow, html[lang="ar"] .pill, html[lang="ar"] .register dt { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; letter-spacing: 0; text-transform: none; font-size: 0.85rem; }
+.switch a[lang="ar"] { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; font-size: 0.9rem; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+.head-tools { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
