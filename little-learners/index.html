@@ -3,21 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Little Learners · Uyoon Tech Solutions</title>
-<meta name="description" content="Little Learners: a free learning game for children aged 4 to 8, with English, Hindi and Arabic words, numbers and alphabets. No ads, no sign-up. By Uyoon Tech Solutions.">
+<title>Little Learners: a free learning game for ages 4 to 8 · Uyoon Tech Solutions</title>
+<meta name="description" content="Little Learners is a free learning game for children aged 4 to 8. English, Hindi and Arabic words, alphabets, numbers and everyday facts. No ads, no sign-up, no data collected, works offline on Android.">
 <link rel="canonical" href="https://tech.utplgroup.com/little-learners/">
+<link rel="alternate" hreflang="en" href="https://tech.utplgroup.com/little-learners/">
+<link rel="alternate" hreflang="ar" href="https://tech.utplgroup.com/little-learners/ar/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Little Learners">
-<meta property="og:description" content="A free learning game for children aged 4 to 8. By Uyoon Tech Solutions.">
+<meta property="og:title" content="Little Learners: learning through play, ages 4 to 8">
+<meta property="og:description" content="English, Hindi and Arabic words, alphabets and numbers. No ads, no sign-up, no data collected, works offline.">
 <meta property="og:url" content="https://tech.utplgroup.com/little-learners/">
 <meta name="theme-color" content="#0F2F4D">
-<link rel="icon" type="image/svg+xml" href="/assets/uyoon-tech-icon.svg">
+<link rel="icon" type="image/svg+xml" href="/assets/little-learners-icon.svg">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@500;600&family=Noto+Kufi+Arabic:wght@700&family=Noto+Sans+Devanagari:wght@600;700&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/little-learners.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Little Learners","operatingSystem":"Android","applicationCategory":"EducationalApplication","inLanguage":["en","hi","ar"],"typicalAgeRange":"4-8","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://tech.utplgroup.com/little-learners/","publisher":{"@type":"Organization","name":"Uyoon Tech Solutions, a unit of Unifair Trading Private Limited","url":"https://tech.utplgroup.com/","email":"support@utplgroup.com"}}
+</script>
 </head>
 <body>
 <!--page-start-->
@@ -27,17 +33,20 @@
       <img class="mark" src="/assets/uyoon-tech-mark.svg" width="46" height="46" alt="">
       <span><span class="brand-name">Uyoon Tech Solutions</span><span class="brand-sub">A unit of Unifair Trading Pvt Ltd</span></span>
     </a>
-    <nav class="nav" aria-label="Main">
-      <a href="/little-learners/" aria-current="page">Little Learners</a>
-      <a href="#about">About</a>
-      <a href="/support/">Support</a>
-      <a href="/little-learners/privacy/">Privacy</a>
-      <a href="/little-learners/terms/">Terms</a>
-    </nav>
+    <div class="head-tools">
+      <nav class="nav" aria-label="Main">
+        <a href="/little-learners/" aria-current="page">Little Learners</a>
+        <a href="#learn">What they learn</a>
+        <a href="#parents">For parents</a>
+        <a href="#faq">FAQ</a>
+        <a href="/support/">Support</a>
+      </nav>
+      <nav class="switch" aria-label="Language"><a href="/little-learners/" lang="en" aria-current="page">EN</a><a href="/little-learners/ar/" lang="ar" hreflang="ar">عربي</a></nav>
+    </div>
   </div>
 </header>
 
-<section class="hero app-hero">
+<section class="hero app-hero ll-hero">
   <div class="wrap">
     <div class="stack" style="gap:22px">
       <div class="app-id">
@@ -48,10 +57,15 @@
         </div>
       </div>
       <h1>Learning through <em>play.</em></h1>
-      <p class="lead">Little Learners is a free, friendly game for children aged 4 to 8 that teaches English, Hindi and Arabic words, numbers, alphabets and everyday facts. No ads, no sign-up, no in-app purchases and no chat.</p>
+      <p class="lead">A free, friendly game that teaches children words, alphabets, numbers and everyday facts in English, Hindi and Arabic. Short rounds, happy rewards, and nothing for a grown-up to worry about.</p>
+      <div class="tagline" aria-label="Highlights"><span>No ads</span><span>No sign-up</span><span>No data collected</span><span>Works offline</span></div>
       <div class="hero-actions">
-        <span class="store-badge" aria-label="Coming soon on Google Play"><small>Coming soon on</small><b>Google Play</b></span>
-        <a class="btn btn-ghost" href="/little-learners/privacy/">Privacy Policy</a>
+        <!-- Google Play (package com.utplgroup.littlelearners). The app is not published yet, so this stays "Coming soon".
+             When it is live: turn both .play-badge <span>s on this page (hero and bottom) into
+             <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.utplgroup.littlelearners" target="_blank" rel="noopener">
+             (the URL is already in data-play-url) and change the small text to "Get it on". Do the same on the other language page. -->
+        <span class="play-badge is-soon" data-play-url="https://play.google.com/store/apps/details?id=com.utplgroup.littlelearners" aria-label="Coming soon on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="#F2A33A"/><path d="M5 3.5l9 8.5-9 8.5z" fill="#FFD58F"/></svg><span><small>Coming soon on</small><b>Google Play</b></span></span>
+        <a class="btn btn-ghost" href="#learn">See what children learn</a>
       </div>
     </div>
     <div class="ll-art" aria-hidden="true">
@@ -61,48 +75,166 @@
   </div>
 </section>
 
+<div class="ll-stats">
+  <div class="wrap">
+    <ul>
+      <li class="ll-stat"><b>4–8</b><small>Years old</small></li>
+      <li class="ll-stat"><b>3</b><small>Languages</small></li>
+      <li class="ll-stat"><b>0</b><small>Ads or purchases</small></li>
+      <li class="ll-stat"><b>0</b><small>Data collected</small></li>
+      <li class="ll-stat"><b>100%</b><small>Plays offline</small></li>
+    </ul>
+  </div>
+</div>
+
 <main>
-  <section class="section" id="about">
+  <section class="section" id="learn">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow">About the game</span>
-        <h2>Made for small hands and curious minds</h2>
-        <p>Short, colourful activities that a child can play alone or with a parent, at their own pace.</p>
+        <span class="eyebrow">What children learn</span>
+        <h2>Three languages, one playful game</h2>
+        <p>Every topic can be played in English, हिन्दी or العربية, with clear spoken words so children can hear and repeat. A grown-up picks the language and the game does the rest.</p>
       </div>
-      <div class="tiles">
-        <div class="tile" style="--accent:#2E86DE">
-          <span class="ico" style="--accent:#2E86DE"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8M8 3v2M6 5c0 4 3 7 6 8"/><path d="M10 5c0 3-2 6-6 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></span>
-          <h3>Three languages</h3>
-          <p>Words, alphabets and numbers in English, Hindi and Arabic.</p>
+      <div class="learn">
+        <div class="learn-card" style="--accent:#184670">
+          <span class="tag">Alphabets</span>
+          <div class="trio"><span>A</span><span lang="hi">अ</span><span lang="ar">أ</span></div>
+          <h3>Letters and sounds</h3>
+          <p>Meet each letter, hear how it sounds and find it among others.</p>
         </div>
-        <div class="tile" style="--accent:#F2A33A">
-          <span class="ico" style="--accent:#F2A33A"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>
-          <h3>Stars, stickers and badges</h3>
-          <p>Rewards and a certificate keep children motivated. Works offline after the first download.</p>
+        <div class="learn-card" style="--accent:#2E9E7A">
+          <span class="tag">Words</span>
+          <div class="trio"><span class="word">Cow</span><span class="word" lang="hi">गाय</span><span class="word" lang="ar">بقرة</span></div>
+          <h3>First words</h3>
+          <p>Everyday words with pictures, so children connect the word to the thing.</p>
         </div>
-        <div class="tile" style="--accent:#20A162">
-          <span class="ico" style="--accent:#20A162"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-          <h3>Safe for children</h3>
-          <p>No ads, no accounts and no personal data collected. Progress stays on your device.</p>
+        <div class="learn-card" style="--accent:#E08A1E">
+          <span class="tag">Numbers</span>
+          <div class="trio"><span>1</span><span lang="hi">१</span><span lang="ar">١</span></div>
+          <h3>Counting and numbers</h3>
+          <p>Count, recognise and compare numbers, step by step.</p>
+        </div>
+        <div class="learn-card" style="--accent:#2E86DE">
+          <span class="tag">Everyday facts</span>
+          <div class="trio"><span>?</span><span>!</span><span>★</span></div>
+          <h3>The world around them</h3>
+          <p>Simple, child-friendly facts that spark curiosity and questions.</p>
         </div>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="wrap cols-2">
-      <div class="stack">
-        <span class="eyebrow">For parents</span>
-        <h2>Your child's privacy comes first</h2>
-        <p>Little Learners is designed to follow Google Play's Families Policy and children's privacy laws such as COPPA. Read exactly what the game does and does not collect in our Privacy Policy.</p>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>Set up once, then let them play</h2>
+        <p>Made for small hands: simple screens, short rounds and a gentle pace. A child can play alone or with a parent.</p>
       </div>
-      <ul class="link-tiles">
-        <li><a href="/little-learners/privacy/"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg></span><span><b>Privacy Policy</b><small>English</small></span><span class="go" aria-hidden="true">→</span></a></li>
-        <li><a href="/little-learners/privacy/ar/" lang="ar" dir="rtl"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><span><b>سياسة الخصوصية</b><small>العربية</small></span><span class="go" aria-hidden="true">←</span></a></li>
-        <li><a href="/little-learners/terms/"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span><b>Terms of Use</b><small>Rules for using the game</small></span><span class="go" aria-hidden="true">→</span></a></li>
-        <li><a href="/support/"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7v.5"/><path d="M12 17h.01"/></svg></span><span><b>Support and FAQ</b><small>Get help</small></span><span class="go" aria-hidden="true">→</span></a></li>
-        <li><a href="/little-learners/privacy/#contact"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><span><b>Grievance Officer</b><small>Complaints and data requests</small></span><span class="go" aria-hidden="true">→</span></a></li>
+      <ol class="steps">
+        <li><h3>A grown-up sets it up</h3><p>Add a first name or nickname (optional), pick an animal picture, an age group (4–5 or 6–8) and the game language.</p></li>
+        <li><h3>Play short rounds</h3><p>Questions match the age group, so younger children are not stuck and older ones are not bored.</p></li>
+        <li><h3>Collect rewards</h3><p>Stars, stickers and badges after each round, and a certificate to celebrate progress.</p></li>
+      </ol>
+      <div class="rewards" style="margin-top:36px" aria-label="Rewards in the game">
+        <span class="reward"><i aria-hidden="true">⭐</i>Stars</span>
+        <span class="reward"><i aria-hidden="true">🦁</i>Stickers</span>
+        <span class="reward"><i aria-hidden="true">🏅</i>Badges</span>
+        <span class="reward"><i aria-hidden="true">📜</i>Certificate</span>
+        <span class="reward"><i aria-hidden="true">📅</i>Learning days</span>
+        <span class="reward"><i aria-hidden="true">📖</i>Words learnt</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="screens">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Screenshots</span>
+        <h2>A look inside the game</h2>
+        <p>Swipe to see more.</p>
+      </div>
+      <div class="gallery" tabindex="0" aria-label="Screenshots">
+        <figure class="shot"><div class="frame"><div class="screen"><img src="/assets/little-learners/01-home-en.webp" alt="Little Learners home screen: Welcome, Sara, today's fact, stickers and learning garden" width="540" height="960" decoding="async"></div></div><figcaption>Home<small>Stickers, facts and progress</small></figcaption></figure>
+        <figure class="shot"><div class="frame"><div class="screen"><img src="/assets/little-learners/03-numbers-play.webp" alt="Numbers quiz asking what comes after 2, 3" width="540" height="960" decoding="async"></div></div><figcaption>Numbers<small>What comes next?</small></figcaption></figure>
+        <figure class="shot"><div class="frame"><div class="screen"><img src="/assets/little-learners/04-hindi-letters.webp" alt="Hindi letter अ with a pineapple, and the word in English, Hindi and Arabic" width="540" height="960" decoding="async"></div></div><figcaption>Hindi letters<small>अ से अनानास</small></figcaption></figure>
+        <figure class="shot"><div class="frame"><div class="screen"><img src="/assets/little-learners/02-animals-learn.webp" alt="Cow shown with the word in English, Hindi and Arabic, tap to hear" width="540" height="960" decoding="async"></div></div><figcaption>Words<small>One word, three languages</small></figcaption></figure>
+        <figure class="shot"><div class="frame"><div class="screen"><img src="/assets/little-learners/05-arabic-play.webp" alt="Arabic letter quiz in right-to-left layout" width="540" height="960" decoding="async"></div></div><figcaption>Arabic<small>Letter quiz, right to left</small></figcaption></figure>
+        <figure class="shot"><div class="frame"><div class="screen"><img src="/assets/little-learners/06-lets-talk.webp" alt="Conversation practice: Hello! What is your name? in three languages" width="540" height="960" decoding="async"></div></div><figcaption>Let's talk<small>Simple conversations</small></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band-dark" id="parents">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Safe by design</span>
+        <h2>Nothing to worry about, on purpose</h2>
+        <p>Little Learners is built to follow Google Play's Families Policy and children's privacy laws such as COPPA, GDPR and India's DPDP Act, by simply not collecting anything.</p>
+      </div>
+      <ul class="nope" aria-label="What Little Learners does not have">
+        <li>No ads</li>
+        <li>No accounts or log-in</li>
+        <li>No in-app purchases</li>
+        <li>No chat or strangers</li>
+        <li>No analytics or trackers</li>
+        <li>No camera, mic or location</li>
+        <li>No links on children's screens</li>
+        <li>No internet needed</li>
       </ul>
+      <div class="cols-2" style="margin-top:40px">
+        <div class="stack">
+          <h3>Grown-ups stay in charge</h3>
+          <ul class="yes">
+            <li><span><b>Settings for grown-ups</b> sit behind a grown-up check, so children cannot change them.</span></li>
+            <li><span><b>A gentle break reminder</b> encourages short sessions. You can switch it off.</span></li>
+            <li><span><b>See each child's progress</b>, change a name or age group, or reset everything at any time.</span></li>
+            <li><span><b>Progress stays on your device.</b> We never see it, and it is never sent anywhere.</span></li>
+          </ul>
+        </div>
+        <ul class="link-tiles">
+          <li><a href="/little-learners/privacy/"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 0 1 4 0V11"/></svg></span><span><b>Privacy Policy</b><small>English</small></span><span class="go" aria-hidden="true">→</span></a></li>
+          <li><a href="/little-learners/privacy/ar/" lang="ar" dir="rtl"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><span><b>سياسة الخصوصية</b><small>العربية</small></span><span class="go" aria-hidden="true">←</span></a></li>
+          <li><a href="/little-learners/terms/"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span><b>Terms of Use</b><small>Rules for using the game</small></span><span class="go" aria-hidden="true">→</span></a></li>
+          <li><a href="/little-learners/privacy/#contact"><span class="ico ico-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><span><b>Grievance Officer</b><small>Complaints and data requests</small></span><span class="go" aria-hidden="true">→</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Questions from parents</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="ll-faq">
+        <details><summary>Is Little Learners really free?</summary><p>Yes. The whole game is free, with no ads, no in-app purchases and no subscription. You pay nothing and we take nothing.</p></details>
+        <details><summary>Does it need the internet?</summary><p>No. The Android app has the game, its audio and its fonts built in. It does not download or send anything, so it works on a plane, in the car or anywhere without a connection.</p></details>
+        <details><summary>Which ages is it for?</summary><p>Children aged 4 to 8. When you set it up, choose the 4–5 or the 6–8 age group, and the questions match it. You can change the age group at any time.</p></details>
+        <details><summary>Which languages can my child learn?</summary><p>English, Hindi (हिन्दी) and Arabic (العربية). Pick the game language in the setup and change it whenever you like.</p></details>
+        <details><summary>Can brothers and sisters share one phone?</summary><p>Yes. Each child gets their own nickname and animal picture, and their progress is kept separately on the device.</p></details>
+        <details><summary>What do you know about my child?</summary><p>Nothing. The nickname, age group and progress are stored only on your device and are never sent to us or to anyone else. Read the <a href="/little-learners/privacy/">Privacy Policy</a> for the details.</p></details>
+        <details><summary>How do I delete my child's progress?</summary><p>On the home screen, use Change name or age, then Remove this child. To delete everything, open Settings for grown-ups and tap Reset everything, or uninstall the app.</p></details>
+        <details><summary>Which devices does it work on?</summary><p>Android, from Google Play. A Windows version is planned for later.</p></details>
+        <details><summary>I found a mistake in a word or a sound.</summary><p>Thank you for telling us. Email <a href="mailto:support@utplgroup.com">support@utplgroup.com</a> with the word and the language, and we will fix it in an update.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="ll-cta">
+        <img src="/assets/little-learners-icon.svg" alt="" width="112" height="112">
+        <div class="stack">
+          <h2>Give them a head start in three languages</h2>
+          <p>Little Learners is coming soon to Google Play. Free, safe and ready to play offline.</p>
+          <div class="hero-actions">
+            <span class="play-badge is-soon" data-play-url="https://play.google.com/store/apps/details?id=com.utplgroup.littlelearners" aria-label="Coming soon on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="#F2A33A"/><path d="M5 3.5l9 8.5-9 8.5z" fill="#FFD58F"/></svg><span><small>Coming soon on</small><b>Google Play</b></span></span>
+            <a class="btn btn-ghost" href="/support/">Questions? Contact support</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -112,7 +244,7 @@
     <div class="foot-cols">
       <div>
         <h3>Little Learners</h3>
-        <p>By Uyoon Tech Solutions, a unit of Unifair Trading Pvt Ltd, India.</p>
+        <p>By Uyoon Tech Solutions, a unit of Unifair Trading Pvt Ltd, India. For children aged 4 to 8, set up by a parent or teacher.</p>
       </div>
       <div>
         <h3>Legal</h3>
