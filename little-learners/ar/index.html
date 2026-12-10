@@ -58,8 +58,11 @@
       <p class="lead">لعبة مجانية ولطيفة تعلّم الأطفال الكلمات والحروف والأرقام ومعلومات من الحياة اليومية بالإنجليزية والهندية والعربية. جولات قصيرة ومكافآت مفرحة، ولا شيء يقلق الكبار.</p>
       <div class="tagline" aria-label="أبرز المزايا"><span>بلا إعلانات</span><span>بلا تسجيل</span><span>لا تجمع أي بيانات</span><span>تعمل دون إنترنت</span></div>
       <div class="hero-actions">
-        <!-- Google Play: عند نشر صفحة التطبيق، استبدل <span> بـ <a class="play-badge" href="https://play.google.com/store/apps/details?id=YOUR.PACKAGE.ID&hl=ar"> وغيّر "قريبًا على" إلى "احصل عليه من". -->
-        <span class="play-badge is-soon" aria-label="قريبًا على Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="#F2A33A"/><path d="M5 3.5l9 8.5-9 8.5z" fill="#FFD58F"/></svg><span><small>قريبًا على</small><b lang="en">Google Play</b></span></span>
+        <!-- Google Play (package com.utplgroup.littlelearners). The app is not published yet, so this stays "Coming soon".
+             When it is live: turn both .play-badge <span>s on this page (hero and bottom) into
+             <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.utplgroup.littlelearners&amp;hl=ar" target="_blank" rel="noopener">
+             (the URL is already in data-play-url) and change the small text to "احصل عليه من". Do the same on the other language page. -->
+        <span class="play-badge is-soon" data-play-url="https://play.google.com/store/apps/details?id=com.utplgroup.littlelearners&amp;hl=ar" aria-label="قريبًا على Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="#F2A33A"/><path d="M5 3.5l9 8.5-9 8.5z" fill="#FFD58F"/></svg><span><small>قريبًا على</small><b lang="en">Google Play</b></span></span>
         <a class="btn btn-ghost" href="#learn">ماذا يتعلّم الأطفال؟</a>
       </div>
     </div>
@@ -224,7 +227,7 @@
           <h2>بداية قوية بثلاث لغات</h2>
           <p>Little Learners قريبًا على Google Play. مجانية وآمنة وجاهزة للعب دون إنترنت.</p>
           <div class="hero-actions">
-            <span class="play-badge is-soon" aria-label="قريبًا على Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="#F2A33A"/><path d="M5 3.5l9 8.5-9 8.5z" fill="#FFD58F"/></svg><span><small>قريبًا على</small><b lang="en">Google Play</b></span></span>
+            <span class="play-badge is-soon" data-play-url="https://play.google.com/store/apps/details?id=com.utplgroup.littlelearners&amp;hl=ar" aria-label="قريبًا على Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="#F2A33A"/><path d="M5 3.5l9 8.5-9 8.5z" fill="#FFD58F"/></svg><span><small>قريبًا على</small><b lang="en">Google Play</b></span></span>
             <a class="btn btn-ghost" href="/support/">لديك سؤال؟ تواصل مع الدعم</a>
           </div>
         </div>
