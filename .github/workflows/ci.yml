@@ -13,11 +13,11 @@ jobs:
         run: |
           python3 scripts/build-kuwait-pages.py
           git diff --exit-code -- kuwait
-      - name: Learn store pages match learn/products.json
+      - name: Learn page matches learn/products.json
         run: |
           python3 scripts/build-learn-pages.py
-          git diff --exit-code -- learn refund-policy terms privacy sitemap.xml
-      - name: No PDF files or PDF links anywhere in the site (paid books stay on the checkout platforms)
+          git diff --exit-code -- learn sitemap.xml
+      - name: No book or spreadsheet files or links on the site (Gumroad delivers them)
         run: |
-          if git ls-files | grep -i '\.pdf$'; then echo "PDF file committed"; exit 1; fi
-          if git grep -n -i -E '\.pdf([?#"'"'"' )]|$)' -- . ':!.github' ':!scripts' ':!README.md'; then echo "PDF link found"; exit 1; fi
+          if git ls-files | grep -i -E '\.(pdf|xlsx?|xlsm)$'; then echo "Paid file committed"; exit 1; fi
+          if git grep -n -i -E '\.(pdf|xlsx?|xlsm)([?#"'"'"' )]|$)' -- . ':!.github' ':!scripts' ':!README.md'; then echo "Link to a paid file found"; exit 1; fi
