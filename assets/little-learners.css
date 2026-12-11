@@ -175,3 +175,7 @@ html[lang="ar"] .shot .screen .soon { font-family: var(--font-ar); letter-spacin
 
 .ll-faq { display: grid; gap: 10px; max-width: 820px; }
 .ll-faq details + details { margin-top: 0; }
+
+/* Supporting note under the learn heading: quiet, so the page stays about children 4–8 */
+.section-head .ll-also { color: var(--muted); font-size: 0.95rem; display: flex; gap: 8px; align-items: baseline; }
+.section-head .ll-also::before { content: "✦"; color: var(--amber-ink); flex: none; font-size: 0.8rem; }
