@@ -13,3 +13,11 @@ jobs:
         run: |
           python3 scripts/build-kuwait-pages.py
           git diff --exit-code -- kuwait
+      - name: Learn store pages match learn/products.json
+        run: |
+          python3 scripts/build-learn-pages.py
+          git diff --exit-code -- learn refund-policy terms privacy sitemap.xml
+      - name: No PDF files or PDF links anywhere in the site (paid books stay on the checkout platforms)
+        run: |
+          if git ls-files | grep -i '\.pdf$'; then echo "PDF file committed"; exit 1; fi
+          if git grep -n -i -E '\.pdf([?#"'"'"' )]|$)' -- . ':!.github' ':!scripts' ':!README.md'; then echo "PDF link found"; exit 1; fi
