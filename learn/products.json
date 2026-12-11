@@ -1,0 +1,33 @@
+{
+  "_help": "Edit this one file to change titles, prices, covers and Gumroad links. Then run: python3 scripts/build-learn-pages.py  (rebuilds learn/index.html). Leave a link empty to show a 'Soon' button. Put only cover images on the website, never the book or spreadsheet files: Gumroad delivers those after payment.",
+
+  "settings": {
+    "gumroad_store": "",
+    "staging_notice": true,
+    "updated": "2026-12-11"
+  },
+
+  "products": [
+    { "id": 0, "hi": "10 AI प्रॉम्प्ट्स (फ़्री)", "en": "10 AI Prompts", "desc": "ChatGPT और Gemini के लिए 10 काम के हिंदी प्रॉम्प्ट्स, बिल्कुल फ़्री।", "price_inr": 0, "price_usd": 0, "link": "", "cover": "" },
+    { "id": 1, "hi": "बच्चों की हिंदी-इंग्लिश वर्कशीट्स", "en": "Kids Hindi-English Worksheets", "desc": "घर पर अक्षर, गिनती और पहले शब्द सिखाने के लिए 74 प्रिंट करने लायक पेज।", "price_inr": 149, "price_usd": 3, "link": "", "cover": "" },
+    { "id": 2, "hi": "बजट और बचत प्लानर", "en": "Budget & Savings Planner", "desc": "हर महीने की कमाई, ख़र्च और बचत एक शीट में (Excel + Google Sheets)।", "price_inr": 149, "price_usd": 3, "link": "", "cover": "" },
+    { "id": 3, "hi": "200 हिंदी AI प्रॉम्प्ट्स", "en": "200 Hindi AI Prompts", "desc": "पढ़ाई, नौकरी, बिज़नेस और सोशल मीडिया के लिए 200 तैयार प्रॉम्प्ट्स।", "price_inr": 149, "price_usd": 4, "link": "", "cover": "" },
+    { "id": 4, "hi": "AI से घर बैठे कमाई", "en": "AI se Ghar Baithe Kamai", "desc": "AI टूल्स से घर बैठे ऑनलाइन कमाई शुरू करने की आसान गाइड।", "price_inr": 149, "price_usd": 4, "link": "", "cover": "" },
+    { "id": 5, "hi": "30 दुकान पोस्ट टेम्पलेट (Canva)", "en": "30 Shop Post Templates (Canva)", "desc": "ऑफ़र, नया माल और त्योहार के लिए 30 तैयार Instagram और WhatsApp पोस्ट।", "price_inr": 149, "price_usd": 4, "link": "", "cover": "" },
+    { "id": 6, "hi": "गल्फ़ जॉब किट", "en": "Gulf Job Kit", "desc": "Gulf की नौकरी के लिए CV, इंटरव्यू, वीज़ा और धोखाधड़ी से बचाव: सब एक जगह।", "price_inr": 199, "price_usd": 5, "link": "", "cover": "" },
+    { "id": 7, "hi": "इंग्लिश कोर्स: बेसिक से प्रो", "en": "English Course Basic to Pro", "desc": "हिंदी से इंग्लिश बोलना सीखें: रोज़ की बातचीत से इंटरव्यू तक।", "price_inr": 299, "price_usd": 7, "link": "", "cover": "" },
+    { "id": 8, "hi": "ई-कॉमर्स बिज़नेस गाइड", "en": "E-commerce Business Guide", "desc": "Meesho, Amazon, Flipkart और अपनी वेबसाइट पर ऑनलाइन बेचना शुरू करें।", "price_inr": 299, "price_usd": 7, "link": "", "cover": "" },
+    { "id": 9, "hi": "अकाउंटिंग कोर्स: बेसिक से प्रो", "en": "Accounting Course Basic to Pro", "desc": "हिसाब-किताब की बुनियाद से Tally, GST और ऑफ़िस अकाउंट्स तक।", "price_inr": 399, "price_usd": 9, "link": "", "cover": "" },
+    { "id": 10, "hi": "Meta Ads कोर्स", "en": "Meta Ads Course", "desc": "Facebook और Instagram विज्ञापन से कम बजट में सही ग्राहक तक पहुँचें।", "price_inr": 399, "price_usd": 9, "link": "", "cover": "" },
+    { "id": 11, "hi": "ऑनलाइन मार्केटिंग कोर्स", "en": "Online Marketing Course", "desc": "Google, सोशल मीडिया, WhatsApp और ईमेल से बिज़नेस बढ़ाने की पूरी गाइड।", "price_inr": 399, "price_usd": 9, "link": "", "cover": "" },
+    { "id": 12, "hi": "YouTuber और Instagram क्रिएटर कोर्स", "en": "YouTuber & Instagram Creator Course", "desc": "मोबाइल से वीडियो बनाना, चैनल बढ़ाना और ब्रांड डील से कमाई।", "price_inr": 399, "price_usd": 9, "link": "", "cover": "" }
+  ],
+
+  "bundles": [
+    { "hi": "गल्फ़ सक्सेस बंडल", "en": "Gulf Success Bundle", "desc": "गल्फ़ जॉब किट + इंग्लिश कोर्स + बजट प्लानर", "price_inr": 449, "price_usd": null, "link": "", "cover": "" },
+    { "hi": "बिज़नेस ग्रोथ बंडल", "en": "Business Growth Bundle", "desc": "ई-कॉमर्स गाइड + Meta Ads + ऑनलाइन मार्केटिंग + 30 पोस्ट टेम्पलेट + 200 AI प्रॉम्प्ट्स", "price_inr": 999, "price_usd": null, "link": "", "cover": "" },
+    { "hi": "करियर बंडल", "en": "Career Bundle", "desc": "इंग्लिश + अकाउंटिंग + ऑनलाइन मार्केटिंग + AI से घर बैठे कमाई", "price_inr": 899, "price_usd": null, "link": "", "cover": "" },
+    { "hi": "क्रिएटर बंडल", "en": "Creator Bundle", "desc": "क्रिएटर कोर्स + ऑनलाइन मार्केटिंग + 200 AI प्रॉम्प्ट्स + 30 पोस्ट टेम्पलेट", "price_inr": 799, "price_usd": null, "link": "", "cover": "" },
+    { "hi": "फ़ुल लाइब्रेरी", "en": "Full Library", "desc": "सभी 12 प्रोडक्ट, एक बार की कीमत में।", "price_inr": 1699, "price_usd": null, "link": "", "cover": "" }
+  ]
+}

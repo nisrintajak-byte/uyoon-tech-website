@@ -39,7 +39,7 @@ TEXT = {
         'title': 'Uyoon Tech Solutions · IT Services for Kuwait and the GCC',
         'desc': 'IT solutions for businesses and families in Kuwait and the GCC: vehicle safety, expense management, custom software development, and Arabic-first digital services.',
         'brand_sub': 'Kuwait · GCC',
-        'nav': [('#solutions', 'Solutions'), ('#why', 'Why us'), ('#contact', 'Contact')],
+        'nav': [('#solutions', 'Solutions'), ('#why', 'Why us'), ('/learn/', 'Learn'), ('#contact', 'Contact')],
         'region_label': 'Choose region', 'india': 'India', 'kuwait': 'Kuwait',
         'lang_label': 'Language',
         'eyebrow': 'Kuwait · GCC',
