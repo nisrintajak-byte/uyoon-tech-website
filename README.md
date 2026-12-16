@@ -14,5 +14,9 @@ Website of **Uyoon Tech Solutions** (a UTPL Group unit). Plain static HTML, no b
   `python3 scripts/build-learn-pages.py`, commit. Add a cover with `scripts/prepare-learn-images.py <slug> <png>`.
   Set `staging_notice` to `false` before go-live. Only cover images live here; Gumroad delivers the files.
   CI fails on any PDF, Excel or ZIP file or link.
+- `/mess-manager/app/` is the Mess Manager web app (PWA), a built Expo web export copied from
+  `nisrintajak-byte/mess-manager` (`website/tech/mess-manager/app/`). Do not edit it by hand; copy a new export over it.
+  `vercel.json` sends every path under `/mess-manager/app/` to its `index.html` so a refresh on a deep link works,
+  and keeps `sw.js` and `index.html` uncached so updates reach users.
 - History before this repo lived in `nisrintajak-byte/mess-manager` under `website/tech`
   and was carried over with `git subtree split`.
