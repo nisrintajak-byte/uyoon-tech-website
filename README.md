@@ -8,5 +8,11 @@ Website of **Uyoon Tech Solutions** (a UTPL Group unit). Plain static HTML, no b
   `/little-learners` with `privacy` (EN), `privacy/ar` (AR) and `terms` (the privacy URL is given to Google Play; keep it).
 - The Kuwait pages are generated: edit `scripts/build-kuwait-pages.py`, run
   `python3 scripts/build-kuwait-pages.py`, and commit the output. CI fails if they drift.
+- **Learn Wid Uyoon** (`/learn/`) is one landing page generated from `learn/products.json`: `store_url` (the Gumroad
+  store, set once), titles, what/who lines, prices, category, badge, cover and `live` (false = hidden). Every Buy link
+  is `store_url/l/<slug>` plus UTM; a visitor's `?ref=CODE` is kept 30 days and added to the links. Edit the JSON, run
+  `python3 scripts/build-learn-pages.py`, commit. Add a cover with `scripts/prepare-learn-images.py <slug> <png>`.
+  Set `staging_notice` to `false` before go-live. Only cover images live here; Gumroad delivers the files.
+  CI fails on any PDF, Excel or ZIP file or link.
 - History before this repo lived in `nisrintajak-byte/mess-manager` under `website/tech`
   and was carried over with `git subtree split`.
