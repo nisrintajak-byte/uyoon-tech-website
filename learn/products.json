@@ -1,33 +1,184 @@
 {
-  "_help": "Edit this one file to change titles, prices, covers and Gumroad links. Then run: python3 scripts/build-learn-pages.py  (rebuilds learn/index.html). Leave a link empty to show a 'Soon' button. Put only cover images on the website, never the book or spreadsheet files: Gumroad delivers those after payment.",
-
-  "settings": {
-    "gumroad_store": "",
-    "staging_notice": true,
-    "updated": "2026-12-11"
+  "_help": "Change titles, prices, badges, Gumroad slugs and 'live' here, then run: python3 scripts/build-learn-pages.py. Each Buy link = store_url + '/l/' + slug + utm. A product with live=false is hidden. When the Gumroad username changes, change store_url only. Only cover images go on the website (add new ones with scripts/prepare-learn-images.py); Gumroad delivers the files.",
+  "store_url": "https://gorikhan.gumroad.com",
+  "utm": "utm_source=website&utm_medium=learn_page",
+  "staging_notice": true,
+  "updated": "2026-12-16",
+  "categories": {
+    "career": "करियर और नौकरी",
+    "english": "इंग्लिश",
+    "business": "बिज़नेस और मार्केटिंग",
+    "ai": "AI",
+    "family": "घर और परिवार"
   },
-
   "products": [
-    { "id": 0, "hi": "10 AI प्रॉम्प्ट्स (फ़्री)", "en": "10 AI Prompts", "desc": "ChatGPT और Gemini के लिए 10 काम के हिंदी प्रॉम्प्ट्स, बिल्कुल फ़्री।", "price_inr": 0, "price_usd": 0, "link": "", "cover": "" },
-    { "id": 1, "hi": "बच्चों की हिंदी-इंग्लिश वर्कशीट्स", "en": "Kids Hindi-English Worksheets", "desc": "घर पर अक्षर, गिनती और पहले शब्द सिखाने के लिए 74 प्रिंट करने लायक पेज।", "price_inr": 149, "price_usd": 3, "link": "", "cover": "" },
-    { "id": 2, "hi": "बजट और बचत प्लानर", "en": "Budget & Savings Planner", "desc": "हर महीने की कमाई, ख़र्च और बचत एक शीट में (Excel + Google Sheets)।", "price_inr": 149, "price_usd": 3, "link": "", "cover": "" },
-    { "id": 3, "hi": "200 हिंदी AI प्रॉम्प्ट्स", "en": "200 Hindi AI Prompts", "desc": "पढ़ाई, नौकरी, बिज़नेस और सोशल मीडिया के लिए 200 तैयार प्रॉम्प्ट्स।", "price_inr": 149, "price_usd": 4, "link": "", "cover": "" },
-    { "id": 4, "hi": "AI से घर बैठे कमाई", "en": "AI se Ghar Baithe Kamai", "desc": "AI टूल्स से घर बैठे ऑनलाइन कमाई शुरू करने की आसान गाइड।", "price_inr": 149, "price_usd": 4, "link": "", "cover": "" },
-    { "id": 5, "hi": "30 दुकान पोस्ट टेम्पलेट (Canva)", "en": "30 Shop Post Templates (Canva)", "desc": "ऑफ़र, नया माल और त्योहार के लिए 30 तैयार Instagram और WhatsApp पोस्ट।", "price_inr": 149, "price_usd": 4, "link": "", "cover": "" },
-    { "id": 6, "hi": "गल्फ़ जॉब किट", "en": "Gulf Job Kit", "desc": "Gulf की नौकरी के लिए CV, इंटरव्यू, वीज़ा और धोखाधड़ी से बचाव: सब एक जगह।", "price_inr": 199, "price_usd": 5, "link": "", "cover": "" },
-    { "id": 7, "hi": "इंग्लिश कोर्स: बेसिक से प्रो", "en": "English Course Basic to Pro", "desc": "हिंदी से इंग्लिश बोलना सीखें: रोज़ की बातचीत से इंटरव्यू तक।", "price_inr": 299, "price_usd": 7, "link": "", "cover": "" },
-    { "id": 8, "hi": "ई-कॉमर्स बिज़नेस गाइड", "en": "E-commerce Business Guide", "desc": "Meesho, Amazon, Flipkart और अपनी वेबसाइट पर ऑनलाइन बेचना शुरू करें।", "price_inr": 299, "price_usd": 7, "link": "", "cover": "" },
-    { "id": 9, "hi": "अकाउंटिंग कोर्स: बेसिक से प्रो", "en": "Accounting Course Basic to Pro", "desc": "हिसाब-किताब की बुनियाद से Tally, GST और ऑफ़िस अकाउंट्स तक।", "price_inr": 399, "price_usd": 9, "link": "", "cover": "" },
-    { "id": 10, "hi": "Meta Ads कोर्स", "en": "Meta Ads Course", "desc": "Facebook और Instagram विज्ञापन से कम बजट में सही ग्राहक तक पहुँचें।", "price_inr": 399, "price_usd": 9, "link": "", "cover": "" },
-    { "id": 11, "hi": "ऑनलाइन मार्केटिंग कोर्स", "en": "Online Marketing Course", "desc": "Google, सोशल मीडिया, WhatsApp और ईमेल से बिज़नेस बढ़ाने की पूरी गाइड।", "price_inr": 399, "price_usd": 9, "link": "", "cover": "" },
-    { "id": 12, "hi": "YouTuber और Instagram क्रिएटर कोर्स", "en": "YouTuber & Instagram Creator Course", "desc": "मोबाइल से वीडियो बनाना, चैनल बढ़ाना और ब्रांड डील से कमाई।", "price_inr": 399, "price_usd": 9, "link": "", "cover": "" }
-  ],
-
-  "bundles": [
-    { "hi": "गल्फ़ सक्सेस बंडल", "en": "Gulf Success Bundle", "desc": "गल्फ़ जॉब किट + इंग्लिश कोर्स + बजट प्लानर", "price_inr": 449, "price_usd": null, "link": "", "cover": "" },
-    { "hi": "बिज़नेस ग्रोथ बंडल", "en": "Business Growth Bundle", "desc": "ई-कॉमर्स गाइड + Meta Ads + ऑनलाइन मार्केटिंग + 30 पोस्ट टेम्पलेट + 200 AI प्रॉम्प्ट्स", "price_inr": 999, "price_usd": null, "link": "", "cover": "" },
-    { "hi": "करियर बंडल", "en": "Career Bundle", "desc": "इंग्लिश + अकाउंटिंग + ऑनलाइन मार्केटिंग + AI से घर बैठे कमाई", "price_inr": 899, "price_usd": null, "link": "", "cover": "" },
-    { "hi": "क्रिएटर बंडल", "en": "Creator Bundle", "desc": "क्रिएटर कोर्स + ऑनलाइन मार्केटिंग + 200 AI प्रॉम्प्ट्स + 30 पोस्ट टेम्पलेट", "price_inr": 799, "price_usd": null, "link": "", "cover": "" },
-    { "hi": "फ़ुल लाइब्रेरी", "en": "Full Library", "desc": "सभी 12 प्रोडक्ट, एक बार की कीमत में।", "price_inr": 1699, "price_usd": null, "link": "", "cover": "" }
+    {
+      "id": 0,
+      "slug": "free-hindi-ai-prompts",
+      "title": "10 मुफ़्त हिंदी AI प्रॉम्प्ट (सैंपल)",
+      "what": "ChatGPT/Gemini से हिंदी में काम करवाने के 10 तैयार प्रॉम्प्ट",
+      "who": "पहली बार AI इस्तेमाल करने वाले, सबके लिए",
+      "price_inr": 0,
+      "category": "ai",
+      "badge": "free",
+      "cover": "/assets/learn/covers/free-hindi-ai-prompts.webp",
+      "live": true
+    },
+    {
+      "id": 1,
+      "slug": "hindi-ai-prompts",
+      "title": "200 रेडीमेड हिंदी AI प्रॉम्प्ट्स",
+      "what": "5 हिस्सों में 200 copy-paste प्रॉम्प्ट: दुकान, सोशल मीडिया, टीचर, स्टूडेंट, घर",
+      "who": "दुकानदार, टीचर, स्टूडेंट, क्रिएटर",
+      "price_inr": 149,
+      "category": "ai",
+      "badge": "",
+      "cover": "/assets/learn/covers/hindi-ai-prompts.webp",
+      "live": true
+    },
+    {
+      "id": 2,
+      "slug": "gulf-job-kit",
+      "title": "गल्फ़ जॉब किट",
+      "what": "Gulf स्टाइल रिज़्यूमे, 50 इंटरव्यू सवाल-जवाब, फ़र्ज़ी एजेंट से बचाव, जाने से पहले की चेकलिस्ट",
+      "who": "दुबई, सऊदी, कुवैत, क़तर में नौकरी ढूँढने वाले",
+      "price_inr": 199,
+      "category": "career",
+      "badge": "popular",
+      "cover": "/assets/learn/covers/gulf-job-kit.webp",
+      "live": true
+    },
+    {
+      "id": 3,
+      "slug": "english-course-hindi",
+      "title": "इंग्लिश कोर्स: बेसिक से प्रो",
+      "what": "4 लेवल, 32 पाठ, जवाब सहित अभ्यास और 30 दिन का प्लान",
+      "who": "जिन्हें इंग्लिश बोलने से डर लगता है, इंटरव्यू की तैयारी वाले",
+      "price_inr": 299,
+      "category": "english",
+      "badge": "popular",
+      "cover": "/assets/learn/covers/english-course-hindi.webp",
+      "live": true
+    },
+    {
+      "id": 4,
+      "slug": "accounting-course-hindi",
+      "title": "अकाउंटिंग कोर्स: बेसिक से प्रो",
+      "what": "ज़ीरो से जर्नल, लेजर, ट्रायल बैलेंस, P&L और बैलेंस शीट, एक दुकान के उदाहरण से",
+      "who": "बिना कॉमर्स वाले, जो अकाउंट्स में करियर बनाना चाहते हैं",
+      "price_inr": 399,
+      "category": "career",
+      "badge": "popular",
+      "cover": "/assets/learn/covers/accounting-course-hindi.webp",
+      "live": true
+    },
+    {
+      "id": 5,
+      "slug": "ecommerce-guide-hindi",
+      "title": "ई-कॉमर्स बिज़नेस गाइड: बेसिक से प्रो",
+      "what": "क्या बेचें, कहाँ बेचें, लिस्टिंग, मुनाफ़े का हिसाब, शिपिंग, COD और रिटर्न",
+      "who": "ऑनलाइन दुकान (Amazon, Meesho आदि) शुरू करने वाले",
+      "price_inr": 299,
+      "category": "business",
+      "badge": "",
+      "cover": "/assets/learn/covers/ecommerce-guide-hindi.webp",
+      "live": true
+    },
+    {
+      "id": 6,
+      "slug": "meta-ads-course-hindi",
+      "title": "Meta Ads कोर्स: बेसिक से प्रो",
+      "what": "Facebook और Instagram ads: सेटअप, पहला कैंपेन, आँकड़े पढ़ना, स्केलिंग",
+      "who": "अपने बिज़नेस के लिए ads चलाने वाले, फ़्रीलांसर",
+      "price_inr": 399,
+      "category": "business",
+      "badge": "",
+      "cover": "/assets/learn/covers/meta-ads-course-hindi.webp",
+      "live": true
+    },
+    {
+      "id": 7,
+      "slug": "online-marketing-hindi",
+      "title": "ऑनलाइन मार्केटिंग कोर्स: बेसिक से प्रो",
+      "what": "सोशल मीडिया, Google Business, SEO, WhatsApp, ईमेल और 90 दिन का प्लान",
+      "who": "छोटे बिज़नेस वाले, डिजिटल मार्केटिंग में करियर चाहने वाले",
+      "price_inr": 399,
+      "category": "business",
+      "badge": "",
+      "cover": "/assets/learn/covers/online-marketing-hindi.webp",
+      "live": false
+    },
+    {
+      "id": 8,
+      "slug": "creator-course-hindi",
+      "title": "यूट्यूबर और इंस्टाग्राम क्रिएटर कोर्स: ज़ीरो से प्रो",
+      "what": "5 लेवल, 27 पाठ: सिर्फ़ मोबाइल से वीडियो, चैनल बढ़ाना, कमाई के 6 रास्ते",
+      "who": "जो YouTube/Instagram से पहचान और कमाई शुरू करना चाहते हैं",
+      "price_inr": 399,
+      "category": "career",
+      "badge": "",
+      "cover": "/assets/learn/covers/creator-course-hindi.webp",
+      "live": true
+    },
+    {
+      "id": 9,
+      "slug": "bolo-aur-seekho",
+      "title": "बोलो और सीखो: AI से अपने फ़ील्ड का काम",
+      "what": "बोलकर हिंदी/उर्दू में टाइप करना, AI से बोलकर पूछना, 30 दिन का प्लान, 8 फ़ील्ड के सवाल",
+      "who": "डिग्री वाले जो अपने फ़ील्ड का काम शुरू करना चाहते हैं",
+      "price_inr": 149,
+      "category": "ai",
+      "badge": "",
+      "cover": "/assets/learn/covers/bolo-aur-seekho.webp",
+      "live": false
+    },
+    {
+      "id": 10,
+      "slug": "ai-se-kamai",
+      "title": "AI से घर बैठे कमाई",
+      "what": "फ़्री AI टूल्स से कमाई के 10 असली तरीके, पहला ग्राहक, 30 दिन का प्लान, फ़्रॉड से बचाव",
+      "who": "घर से कुछ कमाई शुरू करना चाहने वाले",
+      "price_inr": 149,
+      "category": "ai",
+      "badge": "",
+      "cover": "/assets/learn/covers/ai-se-kamai.webp",
+      "live": false
+    },
+    {
+      "id": 11,
+      "slug": "dukan-post-templates",
+      "title": "30 दुकान पोस्ट टेम्पलेट (Canva)",
+      "what": "त्योहार, सेल, नया स्टॉक, रेट लिस्ट के 30 डिज़ाइन, Canva में नाम-नंबर बदलें",
+      "who": "दुकानदार और छोटे बिज़नेस, Instagram/WhatsApp स्टेटस के लिए",
+      "price_inr": 149,
+      "category": "business",
+      "badge": "",
+      "cover": "/assets/learn/covers/dukan-post-templates.webp",
+      "live": false
+    },
+    {
+      "id": 12,
+      "slug": "kids-worksheets",
+      "title": "बच्चों की हिंदी-अंग्रेज़ी वर्कशीट (74 पेज)",
+      "what": "अ से ज्ञ, बारहखड़ी, A–Z, 1–20 गिनती, जोड़-घटाव, प्रिंट करने वाली",
+      "who": "3 से 7 साल के बच्चों के माता-पिता और ट्यूशन टीचर",
+      "price_inr": 149,
+      "category": "family",
+      "badge": "",
+      "cover": "/assets/learn/covers/kids-worksheets.webp",
+      "live": false
+    },
+    {
+      "id": 13,
+      "slug": "budget-planner",
+      "title": "बजट और बचत प्लानर (Excel + Google Sheets)",
+      "what": "महीने का बजट, रोज़ का ख़र्च, घर भेजा पैसा, बचत लक्ष्य, हिसाब अपने आप",
+      "who": "हर परिवार, ख़ासकर विदेश/दूसरे शहर में काम करने वाले",
+      "price_inr": 149,
+      "category": "family",
+      "badge": "",
+      "cover": "/assets/learn/covers/budget-planner.webp",
+      "live": false
+    }
   ]
 }
