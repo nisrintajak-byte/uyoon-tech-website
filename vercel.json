@@ -4,6 +4,16 @@
       "source": "/mess-manager/app",
       "destination": "/mess-manager/app/",
       "permanent": true
+    },
+    {
+      "source": "/learn",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/learn/:path*",
+      "destination": "/",
+      "permanent": false
     }
   ],
   "rewrites": [
