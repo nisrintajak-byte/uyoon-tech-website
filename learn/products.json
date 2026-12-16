@@ -1,5 +1,5 @@
 {
-  "_help": "Change titles, prices, badges, Gumroad slugs and 'live' here, then run: python3 scripts/build-learn-pages.py. Each Buy link = store_url + '/l/' + slug + utm. A product with live=false is hidden. When the Gumroad username changes, change store_url only. Only cover images go on the website (add new ones with scripts/prepare-learn-images.py); Gumroad delivers the files.",
+  "_help": "Reference copy of the Learn Wid Uyoon product list (store_url + '/l/' + slug). The e-books are now sold on the Unifair e-commerce site; this file is no longer used by tech.utplgroup.com and is not deployed.",
   "store_url": "https://gorikhan.gumroad.com",
   "utm": "utm_source=website&utm_medium=learn_page",
   "staging_notice": false,
