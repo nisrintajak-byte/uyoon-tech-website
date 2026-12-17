@@ -497,3 +497,15 @@ details[open] { border-color: color-mix(in srgb, var(--amber) 55%, var(--line));
 .contact-panel .register dt, .contact-panel .register dd { border-color: rgba(255,255,255,0.12); }
 .contact-panel .register a { color: #FFD58F; }
 .register-amber { border-top: 3px solid var(--amber); }
+
+/* Promo video (Mess Manager) */
+.promo-video { margin: 0; display: grid; gap: 16px; }
+.promo-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--navy-deep); border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 18px 40px -24px rgba(15, 47, 77, 0.55); }
+.promo-video figcaption { display: grid; gap: 10px; }
+.chapters-label { font: 600 0.75rem/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.chapters { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chapters button { font: 500 0.92rem/1.2 var(--font-body); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.chapters button b { font: 600 0.78rem/1 var(--font-mono); color: var(--amber-ink); }
+.chapters button:hover, .chapters button[aria-current="true"] { border-color: var(--amber); background: var(--amber-soft); }
+.chapters button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+@media (max-width: 480px) { .chapters button { width: 100%; border-radius: 10px; } .chapters li { width: 100%; } }
