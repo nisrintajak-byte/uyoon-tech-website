@@ -9,7 +9,7 @@
   // One entry per .sh-card, in the same order.
   var DATA = [
     { name: 'Uyoon Tech', tag: 'About us', title: 'Software for everyday life',
-      body: 'Uyoon Tech Solutions builds simple, trustworthy apps for people in India and the GCC. We are a unit of Unifair Trading Pvt Ltd, Indore.',
+      body: 'Uyoon Tech Solutions builds simple, trustworthy apps for people in India and the GCC. We are a unit of Unifair Trading Pvt Ltd.',
       items: ['Four apps: Mess Manager, Uyoon Al Wasel, Salon Booking and Little Learners',
               'Every product works in English, Arabic, Urdu and Hindi',
               'We also build apps and websites for businesses',

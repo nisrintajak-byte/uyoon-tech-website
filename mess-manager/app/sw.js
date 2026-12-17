@@ -42,7 +42,7 @@ self.addEventListener('notificationclick', (event) => {
 /* ---- Offline support (added by scripts/pwa/make-pwa.mjs) ----
    Caches the app itself so it opens without internet. Room data comes from Supabase and is
    kept offline by the app's own store and outbox, so Supabase requests are not touched here. */
-const MM_CACHE = 'mm-pwa-7691109d8259';
+const MM_CACHE = 'mm-pwa-7691109d8259-a1';
 const MM_BASE = '/mess-manager/app';
 const MM_PRECACHE = [
   "/mess-manager/app/",
