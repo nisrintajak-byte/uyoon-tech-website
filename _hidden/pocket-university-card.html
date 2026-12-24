@@ -1,0 +1,33 @@
+<!--
+  HIDDEN FOR NOW (Dec 2026): Pocket University home-page card. This folder is in .vercelignore, so it is
+  never deployed. The live page /pocket-university/ is unlisted (noindex, not in sitemap, no public links).
+
+  TO LAUNCH POCKET UNIVERSITY:
+  1. Paste the <article> below into index.html inside <div class="apps">, after the Little Learners card.
+  2. Hero belt in index.html (the ".abs apps" and ".abs ar-l" rows): add
+       <div><img src="assets/pocket-university-icon.svg" alt="">Pocket University</div>
+     and, in the Arabic row, <div><span>جامعة الجيب</span><b>Android</b></div>
+  3. assets/scanner.js: change "Two apps: Mess Manager and Little Learners" to
+     "Three apps: Mess Manager, Little Learners and Pocket University".
+  4. Remove the noindex <meta> from pocket-university/index.html and privacy.html, the X-Robots-Tag
+     block for /pocket-university in vercel.json, and the "Preview" ribbon on the page.
+  5. Add /pocket-university/ and /pocket-university/privacy.html to sitemap.xml.
+  6. When the APK or Play listing is live, swap the "Coming soon" buttons (see comments on the page).
+
+  Short descriptions for other languages (card level only, per the handoff):
+    HI: Class 1 से 12 तक फ्री ऑफलाइन पढ़ाई — आवाज़ वाले lessons, quiz, streak। हिंदी और English में। NCERT syllabus पर based।
+    AR: تطبيق تعليمي مجاني يعمل بدون إنترنت للصفوف 1 إلى 12: دروس صوتية واختبارات وسلاسل يومية، بالهندية والإنجليزية، وفق منهج NCERT.
+    UR: کلاس 1 سے 12 تک مفت آف لائن پڑھائی: آواز والے اسباق، کوئز اور اسٹریک، ہندی اور انگریزی میں۔ NCERT نصاب پر مبنی۔
+-->
+<article class="app-card" style="--accent:#0D7377">
+  <div class="app-card-cover">
+    <img class="app-card-icon" src="assets/pocket-university-icon.svg" alt="Pocket University app icon" width="84" height="84">
+    <span class="pill">Android · Class 1 to 12 · coming soon</span>
+  </div>
+  <div class="app-card-body">
+    <h3>Pocket University</h3>
+    <span class="app-card-ar" lang="hi">पढ़ो, खेलो, आगे बढ़ो</span>
+    <p>Free offline learning app for Class 1–12. Audio lessons, quizzes, streaks — in Hindi and English. NCERT-aligned.</p>
+  </div>
+  <a class="app-card-cta" href="pocket-university/index.html">Learn more about Pocket University<span class="arrow" aria-hidden="true">→</span></a>
+</article>
