@@ -23,22 +23,7 @@
               'Google Play handles payment. We never see your card or bank details',
               'You can delete your account and its data at any time'],
       foot: 'Privacy policy: tech.utplgroup.com/mess-manager/privacy' },
-    // HIDDEN FOR NOW (Dec 2026): Uyoon Al Wasel and Salon Booking cards are hidden on the home page.
-    // To show them again, uncomment these two entries and unwrap their .sh-card <template> in index.html.
-    // { name: 'Uyoon Al Wasel', tag: 'How it works', title: 'Reach a car owner without their number',
-    //   body: 'A smart QR and NFC sticker for your car. Anyone who scans it can alert you about your vehicle.',
-    //   items: ['The person scanning never sees your phone number',
-    //           'In an emergency they can call for help',
-    //           'Your family gets an alert with the location',
-    //           'In English, Arabic, Urdu and Hindi'],
-    //   foot: 'wasel.utplgroup.com' },
-    // { name: 'Salon Booking', tag: 'How it works', title: 'Book a salon in three steps',
-    //   body: 'Each salon, barbershop or nail studio gets its own booking link with its own name, logo and colours.',
-    //   items: ['Pick a service, a staff member and a free time slot',
-    //           'No app to download',
-    //           'The owner manages services, prices, staff and hours',
-    //           'In English, Arabic and Urdu'],
-    //   foot: 'salon.utplgroup.com' },
+    // Two product entries are hidden for now; restore them from git commit 908ab5c.
     { name: 'Little Learners', tag: 'Privacy in short', title: 'Made for children, collects nothing',
       body: 'A free learning game for ages 4 to 8: words, numbers and alphabets in English, Hindi and Arabic.',
       items: ['No ads of any kind',
@@ -81,7 +66,7 @@
     return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
   }
 
-  // Sticker QR on the Al Wasel card (decorative pattern, not a real code).
+  // Decorative sticker QR pattern, not a real code (used only if a .qr card is present).
   var qr = hero.querySelector('.qr');
   if (qr) {
     var n = 25, r = '', F = [[0, 0], [n - 7, 0], [0, n - 7]];
