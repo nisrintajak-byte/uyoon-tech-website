@@ -18,5 +18,9 @@ Website of **Uyoon Tech Solutions** (a UTPL Group unit). Plain static HTML, no b
   `nisrintajak-byte/mess-manager` (`website/tech/mess-manager/app/`). Do not edit it by hand; copy a new export over it.
   `vercel.json` sends every path under `/mess-manager/app/` to its `index.html` so a refresh on a deep link works,
   and keeps `sw.js` and `index.html` uncached so updates reach users.
+- **Pocket University** (`/pocket-university/`, `privacy.html`) is built but UNLISTED while the app is under construction:
+  `noindex` meta + `X-Robots-Tag` in `vercel.json`, not in `sitemap.xml`, not linked from any page. Its home-page card waits in
+  `_hidden/pocket-university-card.html` (`_hidden/` is in `.vercelignore`, so it is never deployed) with the launch steps.
+  Screenshots in `assets/pocket-university/` come from the app's web test build (`nisrintajak-byte/pocket-university`).
 - History before this repo lived in `nisrintajak-byte/mess-manager` under `website/tech`
   and was carried over with `git subtree split`.
