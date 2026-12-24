@@ -165,6 +165,8 @@ PRODUCTS = [
         },
     },
     {
+        # HIDDEN FOR NOW (Dec 2026): remove 'hidden' to show it again.
+        'hidden': True,
         'id': 'uyoon-al-wasel', 'icon': '/assets/uyoon-al-wasel-icon.png', 'link': 'https://wasel.utplgroup.com',
         'for': ['car', 'family', 'fleet', 'shop', 'restaurant', 'school'],
         'en': {
@@ -193,6 +195,8 @@ PRODUCTS = [
         },
     },
     {
+        # HIDDEN FOR NOW (Dec 2026): remove 'hidden' to show it again.
+        'hidden': True,
         'id': 'salon-booking', 'icon': '/assets/salon-booking-icon.svg', 'link': 'https://salon.utplgroup.com/',
         'for': ['salon', 'nail', 'shop', 'cafe'],
         'en': {
@@ -267,12 +271,16 @@ def product_html(p, lang, t):
       </article>'''
 
 
+# Products marked 'hidden' stay in PRODUCTS but are left off the pages.
+VISIBLE = [p for p in PRODUCTS if not p.get('hidden')]
+
+
 def page(lang):
     t = TEXT[lang]
     other = 'ar' if lang == 'en' else 'en'
     canonical = f'https://tech.utplgroup.com{t["path"]}'
     nav = ''.join(f'<a href="{h}">{e(x)}</a>' for h, x in t['nav'])
-    products = '\n'.join(product_html(p, lang, t) for p in PRODUCTS)
+    products = '\n'.join(product_html(p, lang, t) for p in VISIBLE)
     trust = ''.join(f'<li>{e(x)}</li>' for x in t['trust'])
     why = ''.join(f'<div class="card"><h3>{e(h)}</h3><p>{e(d)}</p></div>' for h, d in t['why'])
     points = ''.join(f'<li>{e(x)}</li>' for x in t['c_points'])
@@ -285,7 +293,7 @@ def page(lang):
             val = f'<span class="ltr">{val}</span>'
         return f'<dd>{val}</dd>'
     reg = ''.join(f'<dt>{e(k)}</dt>{reg_dd(v)}' for k, v in t['reg'])
-    foot_products = ''.join(f'<a href="#p-{p["id"]}">{e(p[lang]["name"])}</a>' for p in PRODUCTS)
+    foot_products = ''.join(f'<a href="#p-{p["id"]}">{e(p[lang]["name"])}</a>' for p in VISIBLE)
     data = {
         'msg-demo': t['msg_demo'], 'msg-sent': t['msg_sent'], 'wa-pending': t['wa_pending'], 'wa-hello': t['wa_hello'],
         'wa-intro': t['wa_intro'], 'demo-for': t['demo_for'], 'l-name': t['f_name'], 'l-mobile': t['f_mobile'],
