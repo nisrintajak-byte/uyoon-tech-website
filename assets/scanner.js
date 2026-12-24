@@ -23,22 +23,7 @@
               'Google Play handles payment. We never see your card or bank details',
               'You can delete your account and its data at any time'],
       foot: 'Privacy policy: tech.utplgroup.com/mess-manager/privacy' },
-    // HIDDEN FOR NOW (Dec 2026): Uyoon Al Wasel and Salon Booking cards are hidden on the home page.
-    // To show them again, uncomment these two entries and unwrap their .sh-card <template> in index.html.
-    // { name: 'Uyoon Al Wasel', tag: 'How it works', title: 'Reach a car owner without their number',
-    //   body: 'A smart QR and NFC sticker for your car. Anyone who scans it can alert you about your vehicle.',
-    //   items: ['The person scanning never sees your phone number',
-    //           'In an emergency they can call for help',
-    //           'Your family gets an alert with the location',
-    //           'In English, Arabic, Urdu and Hindi'],
-    //   foot: 'wasel.utplgroup.com' },
-    // { name: 'Salon Booking', tag: 'How it works', title: 'Book a salon in three steps',
-    //   body: 'Each salon, barbershop or nail studio gets its own booking link with its own name, logo and colours.',
-    //   items: ['Pick a service, a staff member and a free time slot',
-    //           'No app to download',
-    //           'The owner manages services, prices, staff and hours',
-    //           'In English, Arabic and Urdu'],
-    //   foot: 'salon.utplgroup.com' },
+    // Two product entries are hidden for now; see _hidden/.
     { name: 'Little Learners', tag: 'Privacy in short', title: 'Made for children, collects nothing',
       body: 'A free learning game for ages 4 to 8: words, numbers and alphabets in English, Hindi and Arabic.',
       items: ['No ads of any kind',
@@ -79,28 +64,6 @@
     var h = (a * 374761393 + b * 668265263 + c * 2147483647) | 0;
     h = Math.imul(h ^ (h >>> 13), 1274126177);
     return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
-  }
-
-  // Sticker QR on the Al Wasel card (decorative pattern, not a real code).
-  var qr = hero.querySelector('.qr');
-  if (qr) {
-    var n = 25, r = '', F = [[0, 0], [n - 7, 0], [0, n - 7]];
-    var finder = function (x, y) {
-      for (var k = 0; k < 3; k++) {
-        var fx = F[k][0], fy = F[k][1];
-        if (x >= fx && x < fx + 7 && y >= fy && y < fy + 7) {
-          var dx = x - fx, dy = y - fy;
-          return (dx === 0 || dy === 0 || dx === 6 || dy === 6 || (dx > 1 && dx < 5 && dy > 1 && dy < 5)) ? 1 : 0;
-        }
-        if (x >= fx - 1 && x <= fx + 7 && y >= fy - 1 && y <= fy + 7) return 0;
-      }
-      return -1;
-    };
-    for (var y = 0; y < n; y++) for (var x = 0; x < n; x++) {
-      var v = finder(x, y); if (v < 0) v = hash(x, y, 7) < 0.48 ? 1 : 0;
-      if (v) r += '<rect x="' + x + '" y="' + y + '" width="1.02" height="1.02"/>';
-    }
-    qr.innerHTML = '<svg viewBox="0 0 ' + n + ' ' + n + '" fill="#071514">' + r + '</svg>';
   }
 
   hero.classList.add('on');
